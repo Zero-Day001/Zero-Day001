@@ -10,7 +10,6 @@
 ### 🌙 深夜のターミナルとスクリプト。
 
 ![Handle](https://img.shields.io/badge/HANDLE-Zero--Day001-090d16?style=for-the-badge&labelColor=1e1b4b&color=38bdf8)
-![Vibe](https://img.shields.io/badge/VIBE-ANIME%20CYBER-090d16?style=for-the-badge&labelColor=1e1b4b&color=a855f7)
 ![Status](https://img.shields.io/badge/STATUS-ONLINE-090d16?style=for-the-badge&labelColor=1e1b4b&color=f43f5e)
 
 </div>
