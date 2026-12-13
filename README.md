@@ -1,13 +1,17 @@
 <div align="center">
 
-<img src="./avatar.png" alt="ゼロ・デー" width="128" />
+<img src="./banner.svg" alt="ゼロ・デー Banner" width="100%" />
 
-# ⚡ ゼロ・デー // Zero-Day001
-### 🌙 静寂の端末で、構造と自動化を設計する。
+<br />
 
-![Handle](https://img.shields.io/badge/HANDLE-Zero--Day001-0f172a?style=for-the-badge&labelColor=1e293b&color=38bdf8)
-![Style](https://img.shields.io/badge/STYLE-JAPANESE%20CYBER-0f172a?style=for-the-badge&labelColor=1e293b&color=94a3b8)
-![Status](https://img.shields.io/badge/STATUS-ACTIVE%20LAB-0f172a?style=for-the-badge&labelColor=1e293b&color=22c55e)
+<img src="./anime-avatar.png" alt="ゼロ・デー Anime Avatar" width="132" />
+
+# ゼロ・デー // Zero-Day001
+### 🌙 深夜のターミナルとスクリプト。
+
+![Handle](https://img.shields.io/badge/HANDLE-Zero--Day001-090d16?style=for-the-badge&labelColor=1e1b4b&color=38bdf8)
+![Vibe](https://img.shields.io/badge/VIBE-ANIME%20CYBER-090d16?style=for-the-badge&labelColor=1e1b4b&color=a855f7)
+![Status](https://img.shields.io/badge/STATUS-ONLINE-090d16?style=for-the-badge&labelColor=1e1b4b&color=f43f5e)
 
 </div>
 
@@ -17,11 +21,11 @@
 
 > **「影に潜み、仕組みを理解し、再現可能な形で組む。」**
 
-Web utilities, browser extensions, and automated scripts built by **ゼロ・デー** (`@Zero-Day001`) with a focus on speed, clarity, and reliable workflows.
+Web utilities, browser extensions, and automated scripts built by **ゼロ・デー** (`@Zero-Day001`) with a clean anime-inspired night-lab aesthetic.
 
-* 🧩 **言語と基盤 (`Stack`):** Python, JavaScript, HTML/CSS, Cloudflare Workers, Supabase, GitHub Actions
+* ⚡ **言語と基盤 (`Stack`):** Python, JavaScript, HTML/CSS, Cloudflare Workers, Supabase, GitHub Actions
 * 🛠️ **領域 (`Domains`):** Web Tools, Manifest V3 Extensions, Automation Pipelines, Stream & Playlist Tooling
-* ⚙️ **運用 (`Workflow`):** Modular scripts, scheduled triggers, clean logs, iterative debugging
+* 🎯 **運用 (`Workflow`):** Modular scripts, scheduled triggers, clean logs, iterative debugging
 
 ---
 
@@ -58,6 +62,6 @@ Web utilities, browser extensions, and automated scripts built by **ゼロ・デ
 
 <div align="center">
 
-`⚡ ゼロから組む — Built with precision & restraint.`
+`⛩️ ゼロから組む — Night Terminal Edition.`
 
 </div>
